@@ -61,3 +61,7 @@ pip install -r requirements.txt  # app deps
 pip install -r requirements-dev.txt
 pytest -q
 ```
+
+## 開発中の機能
+
+（準備中）
